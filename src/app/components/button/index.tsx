@@ -2,10 +2,9 @@ import { Text, TouchableOpacity, TouchableOpacityProps } from "react-native";
 
 type ButtonProps = TouchableOpacityProps & {
   title: string;
-  isActive?: boolean;
 };
 
-export default function Button({ title, isActive, ...rest }: ButtonProps) {
+export default function Button({ title, ...rest }: ButtonProps) {
   return (
     <TouchableOpacity
      {...rest}
